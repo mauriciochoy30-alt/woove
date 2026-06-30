@@ -1,0 +1,1 @@
+{"version":"0.0.1","configurations":[{"name":"wove-agency","runtimeExecutable":"npm","runtimeArgs":["run","dev"],"port":3002,"autoPort":true}]}
